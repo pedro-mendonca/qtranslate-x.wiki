@@ -1,5 +1,5 @@
-As a translator, you want to make sure the language of the localized project is well-polished. Establishing and following translation rules might seem like a lot of extra work if you are just starting out. But in fact, it helps cut the translation team’s workload by reducing the need for correction and clarification.  Here are some tips on making good translations:  
-  
+As a translator, you want to make sure the language of the localized project is well-polished. Establishing and following translation rules might seem like a lot of extra work if you are just starting out. But in fact, it helps cut the translation team’s workload by reducing the need for correction and clarification.  Here are some tips on making good translations:
+
 #### Don’t include random links ####
 
 The language files for WordPress projects should only contain links to pages found in wordpress.org domains (or other relevant project domains such as bbpress.org) or the translation community’s official documentation. If you need to link to a translated version of the original link, make sure it has a permanent home in one of those places.
