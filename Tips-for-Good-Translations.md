@@ -22,7 +22,7 @@ To get a feel for things like commonly used terms and formality level, try readi
 
 #### Keep it consistent ####
 
-Consistency is one of the most important characteristics of high quality translation. To maintain consistency throughout various WordPress projects, you can use glossary and style guide specific to your language.
+Consistency is one of the most important characteristics of high quality translation. To maintain consistency throughout various WordPress projects, you can use [glossary and style guide](https://make.wordpress.org/polyglots/handbook/translating/glossary-style-guide/) specific to your language.
 
 #### Don’t translate literally, translate organically ####
 
