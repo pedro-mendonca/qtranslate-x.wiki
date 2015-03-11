@@ -2,11 +2,11 @@ As a translator, you want to make sure the language of the localized project is 
 
 
 
-#### Don’t include random links #### 
+#### Don’t include random links ####
 
 The language files for WordPress projects should only contain links to pages found in wordpress.org domains (or other relevant project domains such as bbpress.org) or the translation community’s official documentation. If you need to link to a translated version of the original link, make sure it has a permanent home in one of those places.
 
-#### Don’t translate literally, translate organically #### 
+#### Don’t translate literally, translate organically ####
 
 As a translator, you undoubtedly know that each language is unique. Given that, try to avoid composing your translation in the same structure as the original English string, while sounding natural and still conveys the same message.
 
