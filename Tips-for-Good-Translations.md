@@ -6,26 +6,6 @@ The language files for WordPress projects should only contain links to pages fou
 
 #### Don’t translate literally, translate organically ####
 
-As a translator, you undoubtedly know that each language is unique. Given that, try to avoid composing your translation in the same structure as the original English string, while sounding natural and still conveys the same message.
-
-#### Try to keep the same level of formality (or informality) ####
-
-Exactly what level of formality or informality to use for each message in your target language is something you and your team will have to figure out on your own, but WordPress messages (informational messages in particular) tend to have a politely informal tone in English. Try to accomplish the equivalent in the target language, within your cultural context.
-
-#### Don’t use slang or audience-specific terms ####
-
-Refrain from using colloquialisms that only a certain group of readers will understand. If the uninitiated blogger were to install WordPress in your language, would they know what the term means? Words like pingback, trackback, and feed are exceptions to this rule; they’re terminology that are typically difficult to translate, and many translators choose to leave in English.
-
-#### Learn from other localizations in your language ####
-
-To get a feel for things like commonly used terms and formality level, try reading through the translations of other popular software or service. Of course, WordPress has its own tone and feel, so keep that in mind when you’re reading other localizations, but feel free to dig up UI terms and the like to maintain consistency with other software in your language.
-
-#### Keep it consistent ####
-
-Consistency is one of the most important characteristics of high quality translation. To maintain consistency throughout various WordPress projects, you can use [glossary and style guide](https://make.wordpress.org/polyglots/handbook/translating/glossary-style-guide/) specific to your language.
-
-#### Don’t translate literally, translate organically ####
-
 Being bi- or multi-lingual, you undoubtedly know that the languages you speak have different structures, rhythms, tones, and inflections. Translated messages don’t need to be structured the same way as the English ones: take the ideas that are presented and come up with a message that expresses the same thing in a natural way for the target language. It’s the difference between creating an equal message and an equivalent message: don’t replicate, replace. Even with more structural items in messages, you have creative license to adapt and change if you feel it will be more logical for, or better adapted to, your target audience.
 
 #### Try to keep the same level of formality (or informality) ####
@@ -39,6 +19,10 @@ Some amount of terminology is to be expected in a blog, but refrain from using c
 #### Read other software’s localizations in your language ####
 
 If you get stuck or need direction, try reading through the translations of other popular software tools to get a feel for what terms are commonly used, how formality is addressed, etc. Of course, WordPress has its own tone and feel, so keep that in mind when you’re reading other localizations, but feel free to dig up UI terms and the like to maintain consistency with other software in your language.
+
+#### Keep it consistent ####
+
+Consistency is one of the most important characteristics of high quality translation. To maintain consistency throughout various WordPress projects, you can use [glossary and style guide](https://make.wordpress.org/polyglots/handbook/translating/glossary-style-guide/) specific to your language.
 
 Origin:
 https://make.wordpress.org/polyglots/handbook/translating/expectations/
