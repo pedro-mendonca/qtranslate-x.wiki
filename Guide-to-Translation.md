@@ -27,13 +27,13 @@ Download link: http://poedit.net/download.php
 ## Other translation Tools ##
 https://make.wordpress.org/polyglots/handbook/tools/
 
-## Types of messages ##
-(This section has been moved to the Types of Messages page of the Polyglots handbook.)
+## Other References ##
+### Types of messages ###
+https://make.wordpress.org/polyglots/handbook/translating/types-of-messages/
+### Tips for Good Translations ###
+https://make.wordpress.org/polyglots/handbook/translating/expectations/
 
-## Tips for Good Translations ##
-(This section has been moved to General Expectations page of the Polyglots handbook.) 
 
-
-### References ###
+### Other References ###
 http://codex.wordpress.org/Translating_WordPress
 https://en.support.wordpress.com/translation-style-guide/
