@@ -7,9 +7,8 @@
 ### References ###
 http://codex.wordpress.org/Translating_WordPress
 https://en.support.wordpress.com/translation-style-guide/
-## Translation Tools ##
-https://make.wordpress.org/polyglots/handbook/tools/
-### Translating With Poedit ###
+
+## Translating With Poedit ##
 An open source program for Windows, Mac OS X and UNIX/Linux which provides an easy-to-use GUI for editing PO files and generate MO files.
 https://make.wordpress.org/polyglots/handbook/tools/poedit/
 
@@ -20,3 +19,6 @@ With Poedit you can upload a POT file with the original WordPress strings and cr
  
 ### Download and install Poedit ###
 Download link: http://poedit.net/download.php
+
+## Translation Tools ##
+https://make.wordpress.org/polyglots/handbook/tools/
