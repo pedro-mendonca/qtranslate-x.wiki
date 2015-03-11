@@ -24,5 +24,5 @@ If you get stuck or need direction, try reading through the translations of othe
 
 Consistency is one of the most important characteristics of high quality translation. To maintain consistency throughout various WordPress projects, you can use [glossary and style guide](https://make.wordpress.org/polyglots/handbook/translating/glossary-style-guide/) specific to your language.
 
-Origin:
+From:
 https://make.wordpress.org/polyglots/handbook/translating/expectations/
