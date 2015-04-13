@@ -5,9 +5,9 @@ To add or update translations files using GitHub is a simple 3 steps process as 
 
   1 [Fork the repository](https://github.com/pedro-mendonca/qtranslate-x/wiki/Guide-to-Translation#1-fork-the-repository)
 
-  2 Add or update translation files
+  2 [Add or update translation files](https://github.com/pedro-mendonca/qtranslate-x/wiki/Guide-to-Translation#2-add-or-update-translation-files)
 
-  3 Submit a *Pull Request* to the qTranslate-Team
+  3 [Submit a **P**ull **R**equest to the qTranslate-Team](https://github.com/pedro-mendonca/qtranslate-x/wiki/Guide-to-Translation#3-submit-a-pull-request-to-the-qtranslate-team)
 
 
 resources:
@@ -21,6 +21,9 @@ Create your own forked repository of qTranslate-X by pressing the **Fork** butto
 
 Clone your fork to your computer by pressing **Clone in Desktop** button ![Clone button] (https://help.github.com/assets/images/help/repository/clone-repo-clone-url-button.png)
 
+## 2 Add or update translation files ##
+
+## 3 Submit a Pull Request to the qTranslate-Team ##
 
 ## About Locales ##
 
