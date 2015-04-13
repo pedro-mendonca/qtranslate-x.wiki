@@ -1,4 +1,4 @@
-You can help qTranslate-Team to localize [qTranslate-X](https://wordpress.org/plugins/qtranslate-x/) for WordPress multilanguage plugin to your own language.
+You can help qTranslate-Team to translate [qTranslate-X](https://wordpress.org/plugins/qtranslate-x/) multilanguage plugin for WordPress in your own language.
 
 To contribute by adding or updating translations files using GitHub is a simple 3 steps process as described:
 
