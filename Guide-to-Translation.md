@@ -2,11 +2,11 @@ You can help qTranslate-Team to translate [qTranslate-X](https://wordpress.org/p
 
 To contribute by adding or updating translations files using GitHub is a simple 3 steps process as described:
 
-   1 [Fork qTranslate-X](https://github.com/pedro-mendonca/qtranslate-x/wiki/1-Fork-qTranslate-X)
+   1. [Fork qTranslate-X](https://github.com/pedro-mendonca/qtranslate-x/wiki/1-Fork-qTranslate-X)
 
-   2 [Translate](https://github.com/pedro-mendonca/qtranslate-x/wiki/Guide-to-Translation#2-add-or-update-translation-files)
+   2. [Translate](https://github.com/pedro-mendonca/qtranslate-x/wiki/Guide-to-Translation#2-add-or-update-translation-files)
 
-   3 [Submit Translation to qTranslate-Team](https://github.com/pedro-mendonca/qtranslate-x/wiki/Guide-to-Translation#3-submit-a-pull-request-to-the-qtranslate-team)
+   3. [Submit Translation to qTranslate-Team](https://github.com/pedro-mendonca/qtranslate-x/wiki/Guide-to-Translation#3-submit-a-pull-request-to-the-qtranslate-team)
 
 
 ## Start New Translation ##
