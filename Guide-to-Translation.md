@@ -1,7 +1,10 @@
 # Start New Translation #
-
 # Update Existing Translation #
 
+To add or update translations files using GitHub is a simple 3 steps process as described:
+  1 [Fork the repository](https://github.com/pedro-mendonca/qtranslate-x/wiki/Guide-to-Translation#1-fork-the-repository)
+
+### 1 Fork rhe repository ###
 
 ## About Locales ##
 
