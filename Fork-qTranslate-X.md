@@ -1,6 +1,9 @@
 To contribute with your translation of this plugin, you first need to setup **your own Fork of qTranslate-X**.  
 Every contributions you make are within your own fork and later sended to qTranslate Team.
 
+* [Create New Fork](https://github.com/pedro-mendonca/qtranslate-x/wiki/Fork-qTranslate-X#create-new-fork)
+* [Sync Existing Fork](https://github.com/pedro-mendonca/qtranslate-x/wiki/Fork-qTranslate-X#sync-existing-fork)
+
 ***
 
 ## Create New Fork ##
