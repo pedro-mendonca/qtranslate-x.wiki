@@ -37,6 +37,6 @@ Next: [Translate →](https://github.com/pedro-mendonca/qtranslate-x/wiki/Transl
 ***
 
 #### GitHub Resources ####
-    * [Fork A Repo](https://help.github.com/articles/fork-a-repo/)
-    * [Collaborating](https://help.github.com/categories/collaborating/)
-    * [Syncing a fork](https://help.github.com/articles/syncing-a-fork/)
+    [Fork A Repo](https://help.github.com/articles/fork-a-repo/)
+    [Collaborating](https://help.github.com/categories/collaborating/)
+    [Syncing a fork](https://help.github.com/articles/syncing-a-fork/)
