@@ -27,7 +27,7 @@ Next: [Translate →](https://github.com/pedro-mendonca/qtranslate-x/wiki/Transl
 
 If you already have your own Fork from previous contributions, before you start to translate you need to garantee that your fork is up to date with the latest version of qTranslate-X.
 
-SYNC
+> SYNCING PROCESS
 
 ### Start translating ###
 Your fork is synced, the files should now be accessible in your computer and you are now ready to update your translation of qTranslate-X.
@@ -36,7 +36,7 @@ Next: [Translate →](https://github.com/pedro-mendonca/qtranslate-x/wiki/Transl
 
 ***
 
-#### Resources ####
-    *https://help.github.com/articles/fork-a-repo/
-    *https://help.github.com/categories/collaborating/
-    *https://help.github.com/articles/syncing-a-fork/
+#### GitHub Resources ####
+    * [Fork A Repo](https://help.github.com/articles/fork-a-repo/)
+    * [Collaborating](https://help.github.com/categories/collaborating/)
+    * [Syncing a fork](https://help.github.com/articles/syncing-a-fork/)
