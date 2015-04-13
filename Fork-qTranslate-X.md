@@ -17,7 +17,8 @@ Clone your fork to your computer by pressing **Clone in Desktop** button
 ![Clone button] (https://help.github.com/assets/images/help/repository/clone_in_mac.jpg)
 
 ### Start translating ###
-You are now ready to start translating qTranslate-X. Go to [Translate →](https://github.com/pedro-mendonca/qtranslate-x/wiki/Translate)
+Your Fork is set, you are now ready to start translating qTranslate-X.  
+Go to [Translate →](https://github.com/pedro-mendonca/qtranslate-x/wiki/Translate)
 
 Next: [Translate →](https://github.com/pedro-mendonca/qtranslate-x/wiki/Translate)
 ***
