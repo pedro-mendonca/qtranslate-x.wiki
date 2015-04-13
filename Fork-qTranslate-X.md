@@ -23,3 +23,8 @@ SYNC
 
 
 Next: [2. Translate →](#)
+
+#### Resources ####
+https://help.github.com/articles/fork-a-repo/
+https://help.github.com/categories/collaborating/
+https://help.github.com/articles/syncing-a-fork/
