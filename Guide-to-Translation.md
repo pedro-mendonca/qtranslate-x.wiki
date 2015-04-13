@@ -9,8 +9,11 @@ To contribute by adding or updating translations files using GitHub is a simple 
    3 [Submit a **P**ull **R**equest to the qTranslate-Team](https://github.com/pedro-mendonca/qtranslate-x/wiki/Guide-to-Translation#3-submit-a-pull-request-to-the-qtranslate-team)
 
 
-# Start New Translation #
-# Update Existing Translation #
+## Start New Translation ##
+FORK
+
+## Update Existing Translation ##
+
 
 resources:
 https://help.github.com/articles/fork-a-repo/
