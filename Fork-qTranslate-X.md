@@ -9,7 +9,7 @@ Every contributions you make are within your own fork and later sended to qTrans
 ## Create New Fork ##
 
 ### Fork the repository ###
-Create your own forked repository of qTranslate-X by pressing the **Fork** button in the top of [qTranslate-X GitHub page](https://github.com/qTranslate-Team/qtranslate-x)
+Fork your own copy of qTranslate-X to your account by pressing the **Fork** button in the top of [qTranslate-X GitHub page](https://github.com/qTranslate-Team/qtranslate-x)
 
 ![Fork button](https://help.github.com/assets/images/help/repository/fork_button.jpg)
 
