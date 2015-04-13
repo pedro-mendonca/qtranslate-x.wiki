@@ -1,16 +1,16 @@
-You can help qTranslate-Team to localize [qTranslate-X](https://wordpress.org/plugins/qtranslate-x/) WordPress multilanguage plugin to your own language.
+You can help qTranslate-Team to localize [qTranslate-X](https://wordpress.org/plugins/qtranslate-x/) for WordPress multilanguage plugin to your own language.
+
+To contribute by adding or updating translations files using GitHub is a simple 3 steps process as described:
+
+   1 [Fork the repository](https://github.com/pedro-mendonca/qtranslate-x/wiki/Guide-to-Translation#1-fork-the-repository)
+
+   2 [Translate the necessary files](https://github.com/pedro-mendonca/qtranslate-x/wiki/Guide-to-Translation#2-add-or-update-translation-files)
+
+   3 [Submit a **P**ull **R**equest to the qTranslate-Team](https://github.com/pedro-mendonca/qtranslate-x/wiki/Guide-to-Translation#3-submit-a-pull-request-to-the-qtranslate-team)
+
 
 # Start New Translation #
 # Update Existing Translation #
-
-To add or update translations files using GitHub is a simple 3 steps process as described:
-
-  1 [Fork the repository](https://github.com/pedro-mendonca/qtranslate-x/wiki/Guide-to-Translation#1-fork-the-repository)
-
-  2 [Add or update translation files](https://github.com/pedro-mendonca/qtranslate-x/wiki/Guide-to-Translation#2-add-or-update-translation-files)
-
-  3 [Submit a **P**ull **R**equest to the qTranslate-Team](https://github.com/pedro-mendonca/qtranslate-x/wiki/Guide-to-Translation#3-submit-a-pull-request-to-the-qtranslate-team)
-
 
 resources:
 https://help.github.com/articles/fork-a-repo/
