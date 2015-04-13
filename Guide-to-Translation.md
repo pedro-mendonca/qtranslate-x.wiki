@@ -17,9 +17,9 @@ https://help.github.com/articles/syncing-a-fork/
 
 
 ### 1 Fork the repository ###
-Create your own forked repository of qTranslate-X by pressing the **Fork** button ![Fork](http://upload.wikimedia.org/wikipedia/commons/3/38/GitHub_Fork_Button.png)
+Create your own forked repository of qTranslate-X by pressing the **Fork** button ![Fork button](https://help.github.com/assets/images/help/repository/fork_button.jpg)
 
-Clone your fork to your computer by pressing **Clone in Desktop** button ![Clone] (https://help.github.com/assets/images/help/repository/clone_in_mac.jpg)
+Clone your fork to your computer by pressing **Clone in Desktop** button ![Clone button] (https://help.github.com/assets/images/help/repository/clone_in_mac.jpg)
 
 
 ## About Locales ##
