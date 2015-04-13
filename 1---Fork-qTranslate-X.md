@@ -13,4 +13,4 @@ If you already have your own Fork from previous contributions, before you start 
 SYNC
 
 
-Next: [2 - Translating →](#)
+Next: [2 - Translate →](#)
