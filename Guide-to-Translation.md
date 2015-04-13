@@ -10,7 +10,10 @@ To add or update translations files using GitHub is a simple 3 steps process as 
   3 Submit a *Pull Request* to the qTranslate-Team
 
 
-
+resources:
+https://help.github.com/articles/fork-a-repo/
+https://help.github.com/categories/collaborating/
+https://help.github.com/articles/syncing-a-fork/
 
 
 ### 1 Fork the repository ###
