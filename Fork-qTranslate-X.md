@@ -15,7 +15,7 @@ Clone your fork to your computer by pressing **Clone in Desktop** button
 
 ![Clone button] (https://help.github.com/assets/images/help/repository/clone-repo-clone-url-button.png)
 
-Next: [2. Translate →](#)
+Next: [2. Translate →](https://github.com/pedro-mendonca/qtranslate-x/wiki/Translate)
 
 ## 1.2 Sync Existing Fork##
 
@@ -24,7 +24,7 @@ If you already have your own Fork from previous contributions, before you start 
 SYNC
 
 
-Next: [2. Translate →](#)
+Next: [2. Translate →](https://github.com/pedro-mendonca/qtranslate-x/wiki/Translate)
 
 #### Resources ####
     *https://help.github.com/articles/fork-a-repo/
