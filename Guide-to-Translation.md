@@ -1,3 +1,5 @@
+You can help qTranslate-Team to localize [qTranslate-X](https://wordpress.org/plugins/qtranslate-x/) WordPress multilanguage plugin to your own language.
+
 # Start New Translation #
 # Update Existing Translation #
 
