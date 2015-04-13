@@ -4,7 +4,14 @@ Before start your translation, you first need to setup your own **Fork** of qTra
 
 
 ## 1.1 Create New Fork ##
-FORK
+
+### Fork the repository ###
+Create your own forked repository of qTranslate-X by pressing the **Fork** button in the top of [qTranslate-X GitHub page](https://github.com/qTranslate-Team/qtranslate-x)
+![Fork button](https://help.github.com/assets/images/help/repository/fork_button.jpg)
+
+### Clone in Desktop ###
+Clone your fork to your computer by pressing **Clone in Desktop** button
+![Clone button] (https://help.github.com/assets/images/help/repository/clone-repo-clone-url-button.png)
 
 ## 1.2 Sync Existing Fork##
 
