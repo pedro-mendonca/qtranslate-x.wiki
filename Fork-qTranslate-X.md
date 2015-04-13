@@ -11,3 +11,6 @@ FORK
 If you already have your own Fork from previous contributions, before you start to translate you need to garantee that your fork is up to date with the latest version of qTranslate-X.
 
 SYNC
+
+
+Next: [Add translation →](#)
